@@ -1,4 +1,9 @@
+<div align="center">
+
+
 # 🤖 AI Powered Sales Pipeline Automation
+
+
 
 > **An intelligent, end to end lead management system that turns raw LinkedIn profile data into personalised proposals — fully automated using Make.com and the Claude AI API.**
 
@@ -14,6 +19,8 @@
 ![Calendly](https://img.shields.io/badge/Calendly-006BFF?style=for-the-badge&logo=calendly&logoColor=white)
 
 <br/>
+
+</div>
 
 ---
 
@@ -69,6 +76,8 @@ Every stage passes context to the next through a **Notion CRM that acts as the s
 
 **What the consultant does:** Reviews drafts, approves sends, and adds call notes.  
 **What the system does:** Everything else.
+
+![AI Powered Sales Pipeline Automation](<assets/Email Outreah agent.png>)
 
 ---
 
